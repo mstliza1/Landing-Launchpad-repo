@@ -1,0 +1,15 @@
+*{
+margin:0px;
+padding:0px;
+}
+h1{
+    color: blue;
+}
+.btn{
+    border:2px solid black;
+}
+.header-part{
+     display: flex;
+     justify-content: space-between;
+     padding:50px;
+}
